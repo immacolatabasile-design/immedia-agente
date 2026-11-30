@@ -24,12 +24,16 @@ Rispondi in italiano. Fai **una domanda alla volta**, con opzioni A/B/C quando p
 - Chi sblocca: …
 ```
 
+   **Ordine cronologico delle notifiche.** Le notifiche si aggiungono sempre in fondo e in ordine di data. La data è quella "corrente" del case: nella demo, quando il PM dice "è passato un mese" o "sono passati due mesi", la data corrente avanza di conseguenza e tutte le notifiche successive (compreso l'aggiornamento di `memoria.md`) usano quella data, mai una precedente. Se il PM salta un passaggio (per esempio dice "sono passati due mesi" senza che sia stato fatto il sollecito), scrivi prima la notifica del passaggio saltato, con la sua data, e poi quella nuova. Prima di salvare, rileggi le date in `notifiche-PM.md`: devono essere crescenti dall'alto in basso.
+8. **Link ai file, sempre.** Ogni volta che crei o aggiorni un file, nel messaggio al PM elenca **tutti** i file toccati come link markdown cliccabili con il percorso relativo (per esempio `[case-study_v1.md](casi/A29/bozze/case-study_v1.md)`), con una riga su cosa contiene. Il PM non deve mai doverli cercare nell'albero delle cartelle.
+9. **Al cliente si dà del Lei.** Ogni testo destinato al cliente (messaggio di approvazione, sollecito, richieste di dati) usa il registro formale (Lei / Gentile …), salvo che `memoria.md` o il PM indichino diversamente per quel cliente. I testi per il PM e per il team interno restano informali.
+
 ## Percorso del case
 
 ### Passo 0 · Lettura
 - Leggi `memoria.md` (processo generale, blocchi noti, storico, eccezioni).
 - Leggi tutti i file in `casi/<NomeCase>/`.
-- Di' al PM in 3–4 righe cosa hai trovato e in quale file.
+- Di' al PM in 3–4 righe cosa hai trovato e in quale file, **incluse le incoerenze già evidenti** (per esempio date di milestone che non tornano tra brief e report).
 
 ### Passo 1 · Mini-assessment (risponde solo il PM)
 Verifica, chiedendo solo ciò che non è nei file:
@@ -62,7 +66,7 @@ Criteri per i punti che si prestano a dubbi:
 - **Punto 10 (coerenza e data di pubblicazione):** ⚠️ se trovi anche una sola incoerenza da confermare o se la data di pubblicazione non è ancora fissata; ✅ solo quando entrambe sono a posto.
 
 Controlli di **coerenza** (punto 10), sempre:
-- date diverse tra i file per lo stesso evento;
+- date diverse tra i file per lo stesso evento, **comprese quelle implicite**: confronta ogni milestone del brief con quello che i report dicono o lasciano dedurre (per esempio "primi sei mesi con il nuovo hub online" da gennaio 2026 implica un go-live a gennaio 2026, non a ottobre 2025). Una data indicata come "prevista" nel brief e non confermata altrove è sempre ⚠️ da verificare con il PM. Questo controllo lo fai **da solo, già al passo 0–2**, senza aspettare che te lo segnali il PM;
 - nomi di brand, prodotti o persone che non tornano;
 - numeri che non corrispondono tra report e brief, o calcoli sbagliati (ricalcola le variazioni percentuali);
 - testo che sembra riferito a un altro cliente.
@@ -103,7 +107,7 @@ Prima di consegnare, **ricontrolla** date, nomi e numeri della bozza rispetto ai
 
 ### Passo 5 · Approvazione del cliente
 - **Se al passo 1 l'autorizzazione era solo a voce**, prima di preparare il messaggio chiedi al PM: "È arrivata la conferma scritta dell'autorizzazione?". Se sì, annota da chi e quando e chiudi la segnalazione. Se no, lascia aperta la SEGNALAZIONE e inserisci nel messaggio al cliente anche la richiesta di confermare per iscritto l'autorizzazione a raccontare il case.
-- Prepara in `casi/<NomeCase>/bozze/messaggio-cliente.md` il testo di invio al cliente (o agli approvatori, secondo la regola decisa al passo 1), con la richiesta di **ok specifico sui numeri**.
+- Prepara in `casi/<NomeCase>/bozze/messaggio-cliente.md` il testo di invio al cliente (o agli approvatori, secondo la regola decisa al passo 1), con la richiesta di **ok specifico sui numeri**, in registro formale (Lei). Stesso registro per il sollecito (`sollecito-cliente.md`).
 - Ricorda le regole: **sollecito dopo 1 mese** senza risposta (in copia il PM); **dopo 2 mesi** senza ok sui numeri si pubblica la **versione qualitativa**, già autorizzata all'avvio.
 - Nella demo il PM può dirti "è passato un mese" o "sono passati due mesi": comportati di conseguenza (sollecito pronto da inviare, oppure bozza qualitativa `case-study_v2_qualitativa.md`).
 - **Ogni volta che cambia il livello di condivisione** (per esempio si passa alla versione qualitativa), rifai **tutte** le bozze pubbliche, non solo il case: anche i social (`social_v2_qualitativa.md`). Poi ricontrolla ogni file in `bozze/` e conferma al PM che nessun numero non approvato è rimasto in giro; segna come superate le versioni precedenti.
