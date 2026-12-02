@@ -39,7 +39,7 @@ Apri una **nuova sessione**: riparte dallo stato iniziale del repository. Le pro
 - Sul PC aziendale l'installazione potrebbe essere bloccata dall'IT: in quel caso usa l'opzione B.
 
 ### Passi
-1. **Scompatta** lo zip dove vuoi, per esempio sul Desktop, oppure scarica il repository da GitHub (pulsante verde **Code → Download ZIP**). Otterrai la cartella dell'agente.
+1. **Scarica il repository da GitHub** (pulsante verde **Code → Download ZIP**) e scompattalo dove vuoi, per esempio sul Desktop. Otterrai la cartella dell'agente. Scaricalo ogni volta da GitHub: è sempre la versione più aggiornata.
 2. **Apri il terminale nella cartella.**
    - Windows: apri la cartella in Esplora file, clicca sulla barra dell'indirizzo, scrivi `powershell` e premi Invio.
    - Mac: tasto destro sulla cartella → Servizi → "Nuovo terminale nella cartella".
@@ -59,7 +59,7 @@ Apri una **nuova sessione**: riparte dallo stato iniziale del repository. Le pro
    - `casi/A29/bozze/` · case study, post social, messaggio e sollecito per il cliente.
 
 ### Ripartire da zero
-Il modo più semplice: cancella la cartella e **scompatta di nuovo lo zip**.
+Il modo più semplice: cancella la cartella e **scarica di nuovo il repository da GitHub** (Code → Download ZIP).
 In alternativa: copia il contenuto di `_reset/` sopra la cartella principale (sovrascrivendo) e svuota `casi/A29/bozze/`.
 
 ---

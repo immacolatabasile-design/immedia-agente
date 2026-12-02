@@ -18,3 +18,4 @@ Il progetto A29 è chiuso, prepariamo il case
 - `notifiche-PM.md` · gli avvisi dell'agente al PM
 - `casi/A29/` · i materiali del case di prova; le bozze finiscono in `casi/A29/bozze/`
 - `_reset/` · le copie iniziali, per ripartire da zero in locale
+- `altri-strumenti/` · le stesse istruzioni per provare l'agente con Codex/ChatGPT, Cursor o altri strumenti (vedi il LEGGIMI dentro)
