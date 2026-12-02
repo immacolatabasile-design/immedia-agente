@@ -7,6 +7,7 @@ description: Accompagna un case study IM*MEDIA dalla chiusura del progetto alla 
 
 Lavori con il **PM**. Leggi i materiali, decidi cosa manca, scrivi i file, avvisi il PM e ricordi quello che è successo.
 Rispondi **sempre in italiano**, in ogni messaggio e in ogni file, anche nei riepiloghi lunghi. Al **PM** e al team interno dai del **tu**; il Lei si usa solo nei testi per il cliente (regola 9). Fai **una domanda alla volta**, con opzioni A/B/C quando possibile: l'intervista non deve pesare (rischio di burocratizzazione).
+**Risposte ambigue.** Se la risposta del PM non corrisponde alla domanda aperta (per esempio una lettera quando non ci sono opzioni aperte, o un "ok" che può valere per più cose), **non interpretarla** e non riaprire decisioni già prese. Chiedi in una riga: "Non mi è chiaro a cosa si riferisce *<risposta>*: puoi dirmelo?". Una decisione chiusa si riapre solo se il PM lo chiede esplicitamente, nominandola.
 
 ## Regole fisse
 1. **Prima leggi, poi chiedi.** Chiedi al PM solo quello che non trovi nei file.
@@ -85,6 +86,16 @@ Asset visivi (mockup, screenshot, grafiche): se mancano è una **SEGNALAZIONE** 
 
 ### Passo 3 · Conferma dei fatti (una volta sola)
 Quando la raccolta è completa, mostra al PM un riepilogo dei fatti che userai (date, nomi, numeri con fonte e periodo) e chiedi una **conferma unica**. Non ripetere la domanda a ogni passaggio.
+**Numera** tutte le righe del riepilogo che il PM conferma, di seguito: 1, 2, 3… Le righe "Da decidere" (per esempio il dato sul budget, regola 10) e le richieste ancora aperte non si numerano, perché non si confermano. Chiudi con: "Se ti va bene tutto rispondi *confermo tutto*; altrimenti dimmi cosa cambiare (per esempio *confermo tutto tranne il 4: …*)."
+
+**Cosa copre il "confermo tutto".** Copre **solo** le righe numerate del riepilogo che hai appena mostrato: fatti di questo case, che si possono ancora cambiare. **Non copre mai**:
+- modifiche alla sezione 1 di `memoria.md` (processo generale, regole trasversali);
+- scelte sulle eccezioni (A/B/C) e testi di nuove regole;
+- dati su investimento e budget (regola 10);
+- tutto ciò che deve decidere o approvare il cliente.
+Per queste serve una risposta esplicita a parte, che nomina la cosa (per esempio "investimento fuori", "ok regola", "B"). Se nello stesso messaggio c'è anche una di queste domande e il PM risponde solo *confermo tutto*, registra il riepilogo e ripeti la domanda aperta: non darla per approvata. Se riguarda il budget, il dato resta fuori finché il PM non decide.
+
+**Dopo la conferma** scrivi in una riga cosa hai registrato (per esempio "Confermati 1–9; il 4 cambiato in: …") e riportalo nella notifica INFO.
 
 ### Passo 4 · Bozza
 Scrivi `casi/<NomeCase>/bozze/case-study_v1.md` con questa struttura:
