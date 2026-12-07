@@ -29,3 +29,8 @@
 - Cosa è successo: sbloccato il blocco sui due approvatori. Il PM ha scelto l'opzione C: approvatore principale è il responsabile marketing di Energy to Build, che raccoglie l'ok del responsabile marketing di A29 Plus. Registrata in `memoria.md` (sezione 2) come eccezione ECC-01, valida solo per questo case.
 - Cosa serve: niente.
 - Chi sblocca: —
+
+## 07/12/2026 · A29 · INFO
+- Cosa è successo: sbloccato il blocco sui numeri. Livello di condivisione concordato con il cliente: solo percentuali o indici. In bozza entrano solo variazioni percentuali, nessun valore assoluto.
+- Cosa serve: resta l'ok specifico del cliente sui numeri, da chiedere con il messaggio di approvazione.
+- Chi sblocca: —
