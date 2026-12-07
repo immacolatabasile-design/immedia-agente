@@ -24,3 +24,8 @@
 - Cosa è successo: mancano la citazione del cliente (brief §6: "non richiesta") e una prova esterna (premi, stampa, partner: "nessuno noto"). Mancano anche gli screenshot dell'hub (brief §7: "da chiedere all'art director"); brand book e grafiche social sono già nella cartella del team creativo.
 - Cosa serve: decidere se chiedere una citazione con nome e ruolo e se esiste una prova esterna; chiedere gli screenshot dell'hub all'art director.
 - Chi sblocca: PM (citazione e prova esterna), art director (screenshot).
+
+## 07/12/2026 · A29 · INFO
+- Cosa è successo: sbloccato il blocco sui due approvatori. Il PM ha scelto l'opzione C: approvatore principale è il responsabile marketing di Energy to Build, che raccoglie l'ok del responsabile marketing di A29 Plus. Registrata in `memoria.md` (sezione 2) come eccezione ECC-01, valida solo per questo case.
+- Cosa serve: niente.
+- Chi sblocca: —

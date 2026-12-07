@@ -75,4 +75,9 @@ _Nessuno ancora: da compilare dopo l'assessment generale con i diversi profili d
 _Nessun case ancora registrato._
 
 ### Eccezioni registrate
-_Nessuna eccezione ancora registrata._
+
+#### ECC-01 · Più approvatori lato cliente
+- Case: A29 (07/12/2026)
+- Descrizione: due approvatori lato cliente, uno per brand (responsabile marketing di Energy to Build e responsabile marketing di A29 Plus). Il processo generale ne prevede uno.
+- Come è stata gestita: il PM ha scelto un approvatore principale, il responsabile marketing di Energy to Build, che raccoglie l'ok del responsabile marketing di A29 Plus. Il messaggio di approvazione va al referente principale.
+- Stato: solo per questo case.
